@@ -1,10 +1,11 @@
 "use client";
 
+import { Download } from "lucide-react";
 import { FaFacebookF, FaWikipediaW, FaLinkedinIn } from "react-icons/fa";
 import { useTheme } from "./useTheme";
 import { useTypewriter } from "./useTypewriter";
 
-const roles = ["Professional Scholar.", "Historian.", "Author.", "Professor."];
+const roles = ["A Professional Scholar.", "A Historian.", "An Author.", "A Professor."];
 
 const socialLinks = [
   { icon: FaFacebookF, href: "https://www.facebook.com/ProfessorEgodiUchendu/", label: "Facebook" },
@@ -29,7 +30,7 @@ export default function Hero() {
             Hi, I&apos;m <span className="text-designColor capitalize w-full">Egodi Uchendu</span>
           </h1>
           <h2 className="text-4xl font-bold text-[var(--contrast-strong)]">
-            a <span>{typedRole}</span>
+             <span>{typedRole}</span>
             <span className="text-designColor cursor-blink">|</span>
           </h2>
           <p className="text-base font-bodyFont leading-8 tracking-wide text-[var(--muted-color)]">
@@ -49,6 +50,14 @@ export default function Hero() {
                 </a>
               ))}
             </div>
+            <a
+              href="/files/curriculum-vitae.docx"
+              download
+              className="mt-6 inline-flex items-center gap-2 px-6 py-3 rounded-lg border-[1px] border-designColor text-designColor text-sm font-semibold uppercase tracking-wider hover:bg-designColor hover:text-white duration-300 w-fit"
+            >
+              <Download size={16} />
+              Download CV
+            </a>
           </div>
         </div>
       </div>
